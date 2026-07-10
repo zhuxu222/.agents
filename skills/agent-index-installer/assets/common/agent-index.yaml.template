@@ -1,0 +1,60 @@
+version: 1
+project: <project-name>
+
+workspace:
+  repo_roots:
+    - .agents
+    - repos
+  discovery:
+    recursive: true
+    max_depth: 8
+  exclude_dirs:
+    - .agent
+    - .agent-index
+    - .agents
+    - .codex
+    - .codegraph
+    - .gitnexus
+    - .understand-anything
+    - node_modules
+
+index_system:
+  entry_skill: agent-index-router
+  workspace_skill: agent-index-workspace
+  lifecycle_skill: agent-index-lifecycle
+
+providers:
+  codegraph:
+    enabled: true
+    lifecycle_skill: agent-index-codegraph
+    usage_skill: agent-codegraph-usage
+    scope: code
+    index_scope: repo
+    version: latest
+    wrapper: .agent-index/bin/agent-index.py provider codegraph index
+    mcp: .agent-index/bin/agent-index.py provider codegraph mcp
+
+  gitnexus:
+    enabled: true
+    lifecycle_skill: agent-index-gitnexus
+    usage_skill: agent-gitnexus-usage
+    scope: architecture-impact
+    index_scope: repo-group
+    version: latest
+    wrapper: .agent-index/bin/agent-index.py provider gitnexus index
+    mcp: .agent-index/bin/agent-index.py provider gitnexus mcp
+    home: .agent-index/gitnexus-home
+    group: <project-name>
+    max_file_size: 256KB
+    group_sync_embeddings: auto
+    optional_grammars:
+      dart: false
+      proto: false
+
+repos: []
+
+policies:
+  prefer_indexed_retrieval: true
+  no_parent_codegraph: true
+  no_repo_local_agent_files: true
+  clean_gitnexus_repo_skills: true
