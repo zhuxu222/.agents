@@ -1,4 +1,0 @@
-interface:
-  display_name: "结构化问题解决 / Structured Problem Solving"
-  short_description: "递归分析、受控执行与证据验证 / Structured workflow"
-  default_prompt: "使用 $structured-problem-solving 进行结构化分析、递归规划、受控执行和证据验证 / Use it for structured analysis, recursive planning, controlled execution, and evidence-based verification."

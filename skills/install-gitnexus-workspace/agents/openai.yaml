@@ -1,0 +1,4 @@
+interface:
+  display_name: "Install GitNexus Workspace"
+  short_description: "Install isolated GitNexus workspace tooling"
+  default_prompt: "Use $install-gitnexus-workspace to install or repair isolated GitNexus tooling in this workspace."

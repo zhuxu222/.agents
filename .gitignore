@@ -1,10 +1,10 @@
+# Source-checkout and generated state
+.gitnexus/
+NVIDIA Corporation/
+node_modules/
+*.log
+*.tmp
+
 # Local/editor noise
 .DS_Store
 Thumbs.db
-*.log
-
-# Python cache
-__pycache__/
-*.py[cod]
-.venv/
-.uv-cache/

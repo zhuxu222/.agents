@@ -1,0 +1,4 @@
+interface:
+  display_name: "GitNexus Workspace"
+  short_description: "Operate isolated repository indexes"
+  default_prompt: "Use $gitnexus-workspace to discover, index, and validate the repositories in this workspace."

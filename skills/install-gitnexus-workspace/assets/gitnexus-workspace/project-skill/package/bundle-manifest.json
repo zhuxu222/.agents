@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "bundleVersion": "2.1.4",
+  "gitnexusVersion": "1.6.9",
+  "files": {
+    "SKILL.md": "8ea5a48192c62bba4a9d9bc131e0adfc960a354892be0e40e1e07847adf72848",
+    "agents/openai.yaml": "4431e88eaadded1eb36d1bf76bb49bd6eeb94f8ed10e7fba9c99bc1bc096ef27",
+    "references/operations.md": "f6ba330ca4ad9d7194e9a32619f21c9ee4adfaeb7e9987cb25d192c544646dbf",
+    "scripts/gitnexus-workspace.mjs": "9ee66ea6eb0c52e4c82ed49fadeaa8fe44b2f6e49cd93db5e3076bd678015997",
+    "scripts/gitnexus-workspace.test.mjs": "836ad3ffda2f6dc4cfad1b049f986c7f50a8b31625f42013a0d79f1113ac1b34",
+    "scripts/lib/core.mjs": "83d6c251ae17ae343f229bfd35b90fd957ed2c9e6d3239b6c97c18c8536778b1",
+    "scripts/lib/indexing.mjs": "5b0e1bcce2528e9a65fd16cf7306c2662da6ba3e20fc0733460242cbfcab4f60",
+    "scripts/lib/mcp.mjs": "1db626c2f7676cd907271227cdb5183c3fc2ac2f9926ec57d5f95d949cb2a222",
+    "scripts/lib/recovery.mjs": "c7426710bcd07caf1ec3a252636224d750bd71d24a4c2ad564c4df24845683c3",
+    "scripts/lib/workspace.mjs": "b012569ba74c15fe70032b851868408c37e2a484cdef02041fffefe8303ad43e",
+    "scripts/mcp-launcher.mjs": "f4c7c5a3dc963d258f71d22ec31bfbd315ba2b3b1c1c5c515924215959eef047"
+  }
+}

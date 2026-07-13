@@ -1,4 +1,0 @@
-interface:
-  display_name: "Python Project uv"
-  short_description: "Force project Python work into the workspace-root .venv."
-  default_prompt: "Use $python-project-uv to create, repair, validate, and use the workspace-root .venv for Python work."
