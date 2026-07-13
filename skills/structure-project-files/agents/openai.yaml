@@ -1,0 +1,4 @@
+interface:
+  display_name: "Structure Project Files"
+  short_description: "Enforce functional multi-level file layouts"
+  default_prompt: "Use $structure-project-files to place or reorganize these project files into a functional, ownership-based hierarchy."

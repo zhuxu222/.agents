@@ -1,0 +1,4 @@
+interface:
+  display_name: "Python Project uv"
+  short_description: "Use only the active workspace root .venv"
+  default_prompt: "Use $python-project-uv to perform this Python task through the active workspace root .venv."
